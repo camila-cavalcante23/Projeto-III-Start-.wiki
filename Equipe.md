@@ -18,16 +18,19 @@ Prototipação
 * Camila de Paiva 
 
 Documentação
-* [definir] 
+* Thiago Soares
+
+Teste
+* Erik dos Santos
+* Montoya
 
 front-End
 * Camila de Paiva
 * Germano 
-* Montoya
+
 
 Back-end 
  * Thiago Soares
- * Erik dos Santos
  * Thalysson
 
 
